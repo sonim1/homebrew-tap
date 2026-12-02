@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
 cask "switchtab" do
-  version "1.1.32"
-  sha256 "d4f7338cf8231376db7201b691c0b757dc77c106d8795def759bc0e1486f759f"
+  version "1.1.33"
+  sha256 "52038c96433f514e53c975175d8b91908b5032ffcad0befffb4ebe1ed71f5762"
 
-  url "https://github.com/sonim1/switchtab/releases/download/v#{version}/SwitchTab-#{version}-43.dmg"
+  url "https://github.com/sonim1/switchtab/releases/download/v#{version}/SwitchTab-#{version}-44.dmg"
   name "SwitchTab"
   desc "Fast macOS application switcher"
   homepage "https://github.com/sonim1/switchtab"
