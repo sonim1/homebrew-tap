@@ -5,8 +5,8 @@
 class UpdatebarTui < Formula
   desc "Ink terminal UI for UpdateBar"
   homepage "https://github.com/sonim1/UpdateBar"
-  url "https://github.com/sonim1/UpdateBar/archive/refs/tags/v0.6.37.tar.gz"
-  sha256 "24aa8b37ca1a751ec7c59ac2cf59312a9d02e3ec8915bfe3cb5897f2d7deecbf"
+  url "https://github.com/sonim1/UpdateBar/archive/refs/tags/v0.6.38.tar.gz"
+  sha256 "28a8780bb90add9acedc106555b997cfb75ea59c39eb814e0a272e214f4a8b82"
   license "MIT"
 
   depends_on "node"
