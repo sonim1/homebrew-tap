@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "updatebar-app" do
-  version "0.6.35"
-  sha256 "74864302d72e68a9841a6a59a7ef8c0765bb40c988303561a06db3da6f1993ea"
+  version "0.6.37"
+  sha256 "29fe6405e2a0b0e82d5fcbdd8d92b38152f95ad5bed84bc5293d95850f36139d"
 
   url "https://github.com/sonim1/UpdateBar/releases/download/v#{version}/UpdateBar-#{version}-macos-arm64.dmg"
   name "UpdateBar"
