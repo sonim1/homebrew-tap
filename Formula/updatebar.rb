@@ -5,8 +5,8 @@
 class Updatebar < Formula
   desc "CLI-first update tracker for local tools"
   homepage "https://github.com/sonim1/UpdateBar"
-  url "https://github.com/sonim1/UpdateBar/releases/download/v0.6.38/updatebar-0.6.38-macos-arm64.tar.gz"
-  sha256 "5bfe0a77974b693c2e7858395e178b3da95dcb6fcbcd6998ff95a764266abc81"
+  url "https://github.com/sonim1/UpdateBar/releases/download/v0.6.40/updatebar-0.6.40-macos-arm64.tar.gz"
+  sha256 "40f7213d31a452b3dca4e9432e4a712fb4292490eb17d17976cb8a48c4cfd480"
 
   depends_on arch: :arm64
   depends_on macos: :ventura
